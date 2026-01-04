@@ -1,0 +1,7 @@
+{
+  "name": "مطعم النخبة - Elite Restaurant",
+  "description": "موقع مطعم احترافي كامل باللغة العربية مع لوحة تحكم لإدارة القائمة والطلبات.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
